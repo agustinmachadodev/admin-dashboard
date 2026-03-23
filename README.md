@@ -8,5 +8,6 @@ Proyecto de The Odin Project de un dashboard construido solo con css grid como p
 - CSS
 - CSS Grid
 
-## Objetivo
-Practicar la creación de layouts complejos utilizando CSS Grid.
+## 🔗 Demo
+[Ver proyecto en vivo](https://tu-usuario.github.io/nombre-del-repo/)
+
